@@ -1,3 +1,6 @@
-site_name: Tasca 3 Curs Markdown: Aules i Github
+site_name: Tasca 3 Curs Markdown - Aules i Github
 docs_dir: 'md'
 site_dir: 'docs'
+nav:
+  - Home: index.md
+  - VirtualBox: virtualbox.md
